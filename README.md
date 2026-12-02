@@ -4,9 +4,9 @@ Proyecto final de Programación I — Universidad Libre, Seccional Pereira.
 Programa de consola en Python con MySQL para gestionar estudiantes, docentes, cursos y matrículas.
 
 ## Integrantes
-- Integrante 1
-- Integrante 2
-- Integrante 3
+- Juanita Jaramillo
+- Sofia Montoya
+- Juan David Arevalo
 
 ## Requisitos
 - Python 3.10+
